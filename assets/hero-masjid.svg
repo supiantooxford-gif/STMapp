@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustrasi masjid dan kitab">
+  <defs>
+    <linearGradient id="langit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f7ff"/>
+      <stop offset=".55" stop-color="#f6fdff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="bukit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8dd8c"/>
+      <stop offset="1" stop-color="#79c463"/>
+    </linearGradient>
+    <linearGradient id="tanah" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5cb24f"/>
+      <stop offset="1" stop-color="#3d9440"/>
+    </linearGradient>
+    <linearGradient id="kubah" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2aa158"/>
+      <stop offset="1" stop-color="#0b6b31"/>
+    </linearGradient>
+    <linearGradient id="dinding" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef6ee"/>
+    </linearGradient>
+    <linearGradient id="kayu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c99a5b"/>
+      <stop offset="1" stop-color="#96682f"/>
+    </linearGradient>
+    <linearGradient id="kertas" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffefb"/>
+      <stop offset="1" stop-color="#f2e9d4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- langit -->
+  <rect width="1200" height="520" fill="url(#langit)"/>
+  <circle cx="1010" cy="80" r="120" fill="#fff8d8" opacity=".55"/>
+  <circle cx="1010" cy="80" r="72" fill="#fffdf0" opacity=".8"/>
+
+  <!-- awan -->
+  <g fill="#ffffff" opacity=".92">
+    <ellipse cx="240" cy="86" rx="98" ry="30"/>
+    <ellipse cx="300" cy="68" rx="62" ry="26"/>
+    <ellipse cx="178" cy="70" rx="52" ry="22"/>
+    <ellipse cx="690" cy="58" rx="86" ry="26"/>
+    <ellipse cx="752" cy="44" rx="54" ry="22"/>
+    <ellipse cx="1120" cy="150" rx="70" ry="22" opacity=".7"/>
+  </g>
+
+  <!-- bukit jauh -->
+  <path d="M0 330c90-52 170-18 252-46 84-29 122-66 214-58 96 8 144 58 240 56 110-2 176-56 290-40V520H0Z" fill="url(#bukit)" opacity=".85"/>
+  <path d="M0 366c120-44 200 6 300-24 108-32 168-52 262-30 92 22 150 52 246 34 96-18 168-46 292-22V520H0Z" fill="#8cd172" opacity=".75"/>
+
+  <!-- tanah -->
+  <path d="M0 420c140-28 250 10 380-8 150-20 220-34 360-16 150 19 250 30 460 6V520H0Z" fill="url(#tanah)"/>
+
+  <!-- ===================== MASJID (kanan) ===================== -->
+  <g transform="translate(690 76)">
+    <!-- menara -->
+    <g>
+      <rect x="52" y="86" width="26" height="256" fill="url(#dinding)"/>
+      <rect x="52" y="86" width="26" height="12" fill="#0b6b31"/>
+      <rect x="47" y="120" width="36" height="14" rx="3" fill="#0b6b31" opacity=".85"/>
+      <rect x="58" y="58" width="14" height="32" fill="url(#dinding)"/>
+      <path d="M52 58a13 11 0 0 1 26 0Z" fill="url(#kubah)"/>
+      <circle cx="65" cy="44" r="4.6" fill="#f2c31a"/>
+    </g>
+
+    <!-- badan utama -->
+    <rect x="120" y="196" width="330" height="148" fill="url(#dinding)"/>
+    <rect x="120" y="196" width="330" height="14" fill="#0b6b31"/>
+    <!-- deret lengkung -->
+    <g fill="#0e7a3a" opacity=".9">
+      <path d="M144 344v-56a18 18 0 0 1 36 0v56Z"/>
+      <path d="M196 344v-64a20 20 0 0 1 40 0v64Z"/>
+      <path d="M254 344v-64a20 20 0 0 1 40 0v64Z"/>
+      <path d="M312 344v-64a20 20 0 0 1 40 0v64Z"/>
+      <path d="M370 344v-56a18 18 0 0 1 36 0v56Z"/>
+    </g>
+    <g fill="#ffffff" opacity=".35">
+      <path d="M152 344v-50a10 10 0 0 1 20 0v50Z"/>
+      <path d="M204 344v-58a12 12 0 0 1 24 0v58Z"/>
+      <path d="M262 344v-58a12 12 0 0 1 24 0v58Z"/>
+      <path d="M320 344v-58a12 12 0 0 1 24 0v58Z"/>
+      <path d="M378 344v-50a10 10 0 0 1 20 0v50Z"/>
+    </g>
+    <!-- lantai dua -->
+    <rect x="140" y="152" width="290" height="50" fill="url(#dinding)"/>
+    <g fill="#0e7a3a" opacity=".75">
+      <path d="M158 202v-30a12 12 0 0 1 24 0v30Z"/>
+      <path d="M202 202v-34a13 13 0 0 1 26 0v34Z"/>
+      <path d="M248 202v-34a13 13 0 0 1 26 0v34Z"/>
+      <path d="M294 202v-34a13 13 0 0 1 26 0v34Z"/>
+      <path d="M340 202v-30a12 12 0 0 1 24 0v30Z"/>
+    </g>
+
+    <!-- kubah utama -->
+    <path d="M180 152c0-72 57-118 105-118s105 46 105 118Z" fill="url(#kubah)"/>
+    <path d="M180 152c0-72 57-118 105-118s105 46 105 118Z" fill="none" stroke="#f2c31a" stroke-width="3" opacity=".65"/>
+    <rect x="176" y="146" width="218" height="16" rx="6" fill="#f7f3e2"/>
+    <path d="M222 40c8 12 8 22 0 30-8-8-8-18 0-30Z" fill="#f2c31a" opacity=".9"/>
+    <rect x="282" y="10" width="6" height="26" fill="#f2c31a"/>
+    <circle cx="285" cy="8" r="6" fill="#f2c31a"/>
+    <path d="M279 8a6 6 0 0 0 12 0Z" fill="#f2c31a"/>
+    <circle cx="240" cy="104" r="7" fill="#f2c31a" opacity=".85"/>
+    <circle cx="330" cy="104" r="7" fill="#f2c31a" opacity=".85"/>
+
+    <!-- kubah samping -->
+    <g>
+      <path d="M92 200c0-32 24-52 44-52s44 20 44 52Z" fill="url(#kubah)"/>
+      <rect x="90" y="196" width="92" height="10" rx="4" fill="#f7f3e2"/>
+      <rect x="132" y="128" width="6" height="22" fill="#f2c31a"/>
+      <circle cx="135" cy="126" r="5" fill="#f2c31a"/>
+      <path d="M442 200c0-32 24-52 44-52s44 20 44 52Z" fill="url(#kubah)"/>
+      <rect x="440" y="196" width="92" height="10" rx="4" fill="#f7f3e2"/>
+      <rect x="482" y="128" width="6" height="22" fill="#f2c31a"/>
+      <circle cx="485" cy="126" r="5" fill="#f2c31a"/>
+    </g>
+
+    <!-- pondasi & tangga -->
+    <rect x="108" y="344" width="354" height="16" fill="#e7efe6"/>
+    <rect x="126" y="360" width="318" height="14" fill="#dbe7d9"/>
+    <rect x="252" y="316" width="66" height="44" rx="4" fill="#0b6b31" opacity=".85"/>
+  </g>
+
+  <!-- pohon kanan -->
+  <g>
+    <rect x="1140" y="330" width="12" height="120" fill="#8a5a2b"/>
+    <g fill="#2f8f45">
+      <ellipse cx="1146" cy="308" rx="58" ry="24"/>
+      <ellipse cx="1118" cy="322" rx="42" ry="18"/>
+      <ellipse cx="1176" cy="326" rx="40" ry="16"/>
+    </g>
+    <rect x="1044" y="360" width="10" height="96" fill="#8a5a2b"/>
+    <g fill="#39a04e">
+      <ellipse cx="1049" cy="344" rx="46" ry="20"/>
+      <ellipse cx="1028" cy="356" rx="32" ry="14"/>
+    </g>
+  </g>
+
+  <!-- ===================== KITAB DI REHAL (kiri) ===================== -->
+  <g transform="translate(96 236)">
+    <!-- rehal -->
+    <g stroke="url(#kayu)" stroke-width="15" stroke-linecap="round">
+      <path d="M28 196 176 74" fill="none"/>
+      <path d="M176 196 28 74" fill="none"/>
+    </g>
+    <rect x="22" y="188" width="164" height="12" rx="6" fill="url(#kayu)"/>
+    <!-- kitab terbuka -->
+    <path d="M102 132C64 96 22 92 2 100v-6C24 84 70 88 102 122Z" fill="url(#kertas)"/>
+    <path d="M102 132c38-36 80-40 100-32v-6c-22-10-68-6-100 28Z" fill="url(#kertas)"/>
+    <path d="M102 132C64 96 22 92 2 100v58c20-8 62-4 100 32Z" fill="url(#kertas)"/>
+    <path d="M102 132c38-36 80-40 100-32v58c-20-8-62-4-100 32Z" fill="#fdf8ec"/>
+    <path d="M102 132v58" stroke="#c99a10" stroke-width="2.4"/>
+    <g stroke="#0e7a3a" stroke-width="1.6" opacity=".4">
+      <path d="M16 112h66M16 124h62M16 136h58M16 148h54"/>
+      <path d="M122 112h66M126 124h62M130 136h58M134 148h54"/>
+    </g>
+    <ellipse cx="102" cy="140" rx="10" ry="6" fill="#f2c31a" opacity=".85"/>
+  </g>
+
+  <!-- rumput depan -->
+  <path d="M0 470c180-26 300 14 470-6 170-20 290-8 430 6 120 12 220 4 300-6V520H0Z" fill="#2f8f45" opacity=".55"/>
+  <g fill="#ffffff" opacity=".25">
+    <circle cx="180" cy="470" r="7"/><circle cx="420" cy="456" r="5"/>
+    <circle cx="640" cy="480" r="6"/><circle cx="900" cy="466" r="5"/>
+  </g>
+</svg>

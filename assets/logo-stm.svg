@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Lambang STM Application">
+  <defs>
+    <linearGradient id="lgreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a8b46"/>
+      <stop offset=".55" stop-color="#0d6a33"/>
+      <stop offset="1" stop-color="#08471f"/>
+    </linearGradient>
+    <linearGradient id="lgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe98a"/>
+      <stop offset=".5" stop-color="#f2c31a"/>
+      <stop offset="1" stop-color="#c99a10"/>
+    </linearGradient>
+    <clipPath id="lclip">
+      <path d="M60 5 112 44 92 115 28 115 8 44Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- pita emas luar -->
+  <path d="M60 2 116 43 95 118H25L4 43Z" fill="url(#lgold)"/>
+  <path d="M60 7 111 45 91 113H29L9 45Z" fill="url(#lgreen)"/>
+
+  <g clip-path="url(#lclip)">
+    <circle cx="60" cy="43" r="46" fill="none" stroke="url(#lgold)" stroke-width="1.2" opacity=".45"/>
+    <!-- bintang lima di lengkung atas -->
+    <g fill="url(#lgold)">
+      <path d="m60 16 2.4 5 5.5.7-4 3.8 1 5.4-4.9-2.7-4.9 2.7 1-5.4-4-3.8 5.5-.7Z"/>
+      <circle cx="34" cy="26" r="2.3"/><circle cx="86" cy="26" r="2.3"/>
+      <circle cx="24" cy="43" r="1.9"/><circle cx="96" cy="43" r="1.9"/>
+    </g>
+
+    <!-- masjid putih -->
+    <g fill="#ffffff">
+      <rect x="34" y="82" width="52" height="16" rx="1.6"/>
+      <path d="M38 82V70a22 22 0 0 1 44 0v12Z"/>
+      <path d="M48 82V75a5 5 0 0 1 10 0v7Zm14 0V75a5 5 0 0 1 10 0v7Z" fill="#0d6a33"/>
+      <rect x="27" y="62" width="7" height="36" rx="1.4"/>
+      <path d="M25 62a5.5 4.6 0 0 1 11 0Z"/>
+      <rect x="86" y="62" width="7" height="36" rx="1.4"/>
+      <path d="M84 62a5.5 4.6 0 0 1 11 0Z"/>
+      <rect x="58.6" y="46" width="2.8" height="7"/>
+    </g>
+    <circle cx="60" cy="43" r="4.2" fill="url(#lgold)"/>
+
+    <!-- kitab terbuka -->
+    <g>
+      <path d="M60 104c-6-4.6-14-5.4-22-4.6v-9.6c8-.8 16 0 22 4.6Z" fill="#fffdf7"/>
+      <path d="M60 104c6-4.6 14-5.4 22-4.6v-9.6c-8-.8-16 0-22 4.6Z" fill="#f3ead2"/>
+      <path d="M60 104v-9.6" stroke="#c99a10" stroke-width="1.6"/>
+      <path d="M42 93.6h10M42 97h8M68 93.6h10M70 97h8" stroke="#0d6a33" stroke-width="1" opacity=".45"/>
+    </g>
+  </g>
+</svg>

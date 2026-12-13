@@ -1,0 +1,26 @@
+{
+  "sumber": "Keputusan Presiden Nomor 8 Tahun 2024 serta Keputusan Bersama Menteri Agama, Menteri Ketenagakerjaan, dan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (SKB 3 Menteri)",
+  "catatan": "Hanya memuat hari libur nasional yang tanggalnya ditetapkan SETIAP TAHUN (Tahun Baru Imlek, Hari Suci Nyepi, Hari Raya Waisak). Hari libur yang tanggalnya tetap atau dapat dihitung (Masehi, Kristen, Hijriah) dihitung di inc/libur.php. Tambahkan blok tahun baru di sini setelah SKB 3 Menteri tahun itu terbit — jangan menebak tanggalnya.",
+  "tahunan": {
+    "2024": [
+      { "tanggal": "2024-02-10", "judul": "Tahun Baru Imlek", "jenis": "tionghoa" },
+      { "tanggal": "2024-03-11", "judul": "Hari Suci Nyepi (Tahun Baru Saka)", "jenis": "hindu" },
+      { "tanggal": "2024-05-23", "judul": "Hari Raya Waisak", "jenis": "buddha" }
+    ],
+    "2025": [
+      { "tanggal": "2025-01-29", "judul": "Tahun Baru Imlek", "jenis": "tionghoa" },
+      { "tanggal": "2025-03-29", "judul": "Hari Suci Nyepi (Tahun Baru Saka)", "jenis": "hindu" },
+      { "tanggal": "2025-05-12", "judul": "Hari Raya Waisak", "jenis": "buddha" }
+    ],
+    "2026": [
+      { "tanggal": "2026-02-17", "judul": "Tahun Baru Imlek", "jenis": "tionghoa" },
+      { "tanggal": "2026-03-19", "judul": "Hari Suci Nyepi (Tahun Baru Saka)", "jenis": "hindu" },
+      { "tanggal": "2026-05-31", "judul": "Hari Raya Waisak", "jenis": "buddha" }
+    ],
+    "2027": [
+      { "tanggal": "2027-02-06", "judul": "Tahun Baru Imlek", "jenis": "tionghoa" },
+      { "tanggal": "2027-03-08", "judul": "Hari Suci Nyepi (Tahun Baru Saka)", "jenis": "hindu" },
+      { "tanggal": "2027-05-20", "judul": "Hari Raya Waisak", "jenis": "buddha" }
+    ]
+  }
+}
